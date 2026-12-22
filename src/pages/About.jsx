@@ -12,7 +12,7 @@ import about1 from "../assets/Images1/about1.png"
 const data = {
   event: {
     title: "About Us",
-    date: "24th - 25th Sep 2027",
+    date: "22nd - 23rd Feb 2027",
     organizer: "Helix Conferences",
     description: [
       <>
@@ -98,7 +98,7 @@ highlights: [
 
 
   dates: {
-    eventDate: "24th-25th Sep 2027",
+    eventDate: "22nd-23rd Feb 2027",
     venue: "Osaka, Japan",
     registrationDeadline: "To be announced",
   },
@@ -127,7 +127,7 @@ Fostering Collaboration Driving Advanced Cyber Defense Impact
       </h1>
       <p className="text-center text-gray-600 text-3xl mb-6">
         <strong>
-          24<sup></sup> - 25<sup></sup> Sep 2027
+          22<sup></sup> - 23<sup></sup> Feb 2027
         </strong>
       </p>
 

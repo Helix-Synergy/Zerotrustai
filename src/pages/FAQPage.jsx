@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will ZEROTRUSTAI-2027 take place?",
     answer:
-      "ZEROTRUSTAI-2027 will be held on September 24–25, 2027, in Osaka, Japan.",
+      "ZEROTRUSTAI-2027 will be held on February 22–23, 2027, in Osaka, Japan.",
   },
   {
     question: "What are the key highlights of ZEROTRUSTAI-2027?",
