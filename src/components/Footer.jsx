@@ -2,7 +2,7 @@ import React from "react";
 import logo from "../assets/logo.png";
 import { Link } from "react-router-dom";
 import { socialLinks, WhatsAppIcon } from "../utils/Quick Links/Links";
-import { ChevronRight, Mail, MapPin, Phone } from "lucide-react";
+import { ChevronRight, Mail, MapPin } from "lucide-react";
 
 const Footer = () => {
   const nav_links = [
