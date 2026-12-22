@@ -1,18 +1,9 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import {
-  Brain,
-  HeartPulse,
-  SmilePlus,
-  Dna,
-  Video,
-  Globe,
-  Biohazard,
-  Radiation,
   Star,
   User,
   BookOpen,
-  Stethoscope,
   PackageSearch,
   Rocket,
 } from "lucide-react";
@@ -21,7 +12,7 @@ import about1 from "../assets/Images1/about1.png"
 const data = {
   event: {
     title: "About Us",
-    date: "25th - 27th Nov 2025",
+    date: "24th - 25th Sep 2027",
     organizer: "Helix Conferences",
     description: [
       <>
@@ -107,9 +98,9 @@ highlights: [
 
 
   dates: {
-    eventDate: "25th-27th Nov 2025",
-    venue: "Novotel Valencia, Spain",
-    registrationDeadline: "1st Nov 2025",
+    eventDate: "24th-25th Sep 2027",
+    venue: "Osaka, Japan",
+    registrationDeadline: "To be announced",
   },
 };
 
@@ -136,7 +127,7 @@ Fostering Collaboration Driving Advanced Cyber Defense Impact
       </h1>
       <p className="text-center text-gray-600 text-3xl mb-6">
         <strong>
-          24<sup></sup> - 25<sup></sup> Sep 2026
+          24<sup></sup> - 25<sup></sup> Sep 2027
         </strong>
       </p>
 
@@ -152,7 +143,7 @@ Fostering Collaboration Driving Advanced Cyber Defense Impact
       {/* Join Section */}
       <section className="mb-10 text-center w-full min-w-4xl px-2 md:px-12 lg:px-24">
         <h2 className="text-3xl font-bold text-one mb-4 w-full">
-          Join the Global Community at on ZEROTRUSTAI-2026
+          Join the Global Community at on ZEROTRUSTAI-2027
         </h2>
         {data.join.map((para, idx) => (
           <p
