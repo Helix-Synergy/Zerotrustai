@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from "react";
 import ScheduleData from "./ScheduleData";
-import { Link } from "react-router-dom";
 
 const EventSchedule = ({ height, name, link }) => {
   const [plan1, setPlan1] = useState([]);
@@ -69,11 +68,11 @@ const EventSchedule = ({ height, name, link }) => {
             <p className="text-base md:text-lg font-semibold text-white drop-shadow-sm">
               {day === 1 ? (
                 <>
-                  24<sup></sup> Sep 2026
+                  24<sup></sup> Sep 2027
                 </>
               ) : (
                 <>
-                  25<sup></sup> Sep 2026
+                  25<sup></sup> Sep 2027
                 </>
               )}
             </p>
