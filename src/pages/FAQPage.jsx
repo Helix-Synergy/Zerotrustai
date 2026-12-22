@@ -10,22 +10,22 @@ const faqLinks = {
 
 export const faqData = [
   {
-    question: "What is ZEROTRUSTAI-2026?",
+    question: "What is ZEROTRUSTAI-2027?",
     answer:
-      "ZEROTRUSTAI-2026, officially titled the “Zero-Trust Security & AI Defense Forum”, is a premier international conference organized by Helix Conferences. The forum brings together cybersecurity leaders, AI researchers, defense experts, enterprises, startups, and policymakers to explore Zero-Trust architectures, AI-driven security, cyber resilience, threat intelligence, and next-generation defense strategies.",
+      "ZEROTRUSTAI-2027, officially titled the “Zero-Trust Security & AI Defense Forum”, is a premier international conference organized by Helix Conferences. The forum brings together cybersecurity leaders, AI researchers, defense experts, enterprises, startups, and policymakers to explore Zero-Trust architectures, AI-driven security, cyber resilience, threat intelligence, and next-generation defense strategies.",
   },
   {
-    question: "When and where will ZEROTRUSTAI-2026 take place?",
+    question: "When and where will ZEROTRUSTAI-2027 take place?",
     answer:
-      "ZEROTRUSTAI-2026 will be held on September 24–25, 2026, in Osaka, Japan.",
+      "ZEROTRUSTAI-2027 will be held on September 24–25, 2027, in Osaka, Japan.",
   },
   {
-    question: "What are the key highlights of ZEROTRUSTAI-2026?",
+    question: "What are the key highlights of ZEROTRUSTAI-2027?",
     answer:
       "Keynote addresses by global cybersecurity experts, AI security workshops, real-world Zero-Trust implementations, advanced threat detection sessions, panel discussions, live technology demonstrations, startup showcases, and high-impact networking opportunities.",
   },
   {
-    question: "What topics and tracks are covered at ZEROTRUSTAI-2026?",
+    question: "What topics and tracks are covered at ZEROTRUSTAI-2027?",
     answer: (
       <>
         Explore the complete list of conference tracks here:{" "}
@@ -35,7 +35,7 @@ export const faqData = [
           rel="noopener noreferrer"
           className="text-blue-600 underline"
         >
-          ZEROTRUSTAI-2026 Tracks
+          ZEROTRUSTAI-2027 Tracks
         </a>
         .
       </>
@@ -87,14 +87,14 @@ export const faqData = [
       "Standard presentation slots are typically 15–20 minutes, including Q&A. Final guidelines will be shared upon acceptance.",
   },
   {
-    question: "Who should attend ZEROTRUSTAI-2026?",
+    question: "Who should attend ZEROTRUSTAI-2027?",
     answer:
       "Cybersecurity professionals, CISOs, AI researchers, cloud architects, DevSecOps engineers, government officials, defense professionals, technology providers, startups, and academicians.",
   },
   {
     question: "How many participants are expected?",
     answer:
-      "ZEROTRUSTAI-2026 is expected to host 150+ international participants, including speakers, delegates, exhibitors, and sponsors.",
+      "ZEROTRUSTAI-2027 is expected to host 150+ international participants, including speakers, delegates, exhibitors, and sponsors.",
   },
   {
     question: "Can I submit multiple abstracts?",
