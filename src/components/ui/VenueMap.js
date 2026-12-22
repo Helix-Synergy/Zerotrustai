@@ -1,5 +1,5 @@
 
-import React, { useState } from 'react';
+import React from 'react';
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
@@ -21,8 +21,8 @@ const tileOptions = {
 };
 
 const VenueMap = () => {
-  const [tileURL, setTileURL] = useState(tileOptions["Carto Light"]);
-  const position = [39.4554, -0.3516]; // Example: Valencia
+  const tileURL = tileOptions["Carto Light"];
+  const position = [34.6937, 135.5023]; // Osaka, Japan (city-level marker)
   const greenIcon = new L.Icon({
     iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-black.png',
     shadowUrl: iconShadow,
@@ -49,7 +49,7 @@ const VenueMap = () => {
         <MapContainer center={position} zoom={15} scrollWheelZoom={true} className="h-full w-full">
           <TileLayer url={tileURL} attribution="&copy; CartoDB contributors" />
           <Marker position={position} icon={greenIcon}>
-            <Popup>   ZEROTRUSTAI 2026 Venue</Popup>
+            <Popup>   ZEROTRUSTAI 2027 — Osaka, Japan (venue details to be announced)</Popup>
           </Marker>
         </MapContainer>
       </div>
